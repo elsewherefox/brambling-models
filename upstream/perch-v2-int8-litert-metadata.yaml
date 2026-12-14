@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: Copyright 2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+# SPDX-License-Identifier: Apache-2.0
+
+schema_version: 1.0.0
+report_type: audio-classification
+task_type: audio-classification
+title: Perch V2 INT8 — Compute Flow
+description: >-
+  INT8 LiteRT bioacoustics audio-classification package derived from Perch V2. The package uses a
+  fixed batch size and returns probabilities for 14,795 classes together with intermediate model
+  representations.
+family_name: Perch V2
+id: Arm/perch-v2-int8-litert
+filename: perch_v2_8bit.tflite
+base_model_id: ernensbjorn/perch-v2-int8-tflite
+vendor: Google
+base_model_url: https://huggingface.co/ernensbjorn/perch-v2-int8-tflite
+weight_dtype: int8
+profile: Baseline
+model_size_mb: 105.059056
+format: litert
